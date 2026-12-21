@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASCUA | Digital Studio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101010;
+      color: white;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 6%;
+      border-bottom: 1px solid #333;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .logo {
+      font-size: 30px;
+      font-weight: bold;
+      letter-spacing: 5px;
+      color: #ff6b22;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 20px;
+      background: radial-gradient(
+        ellipse at center, #57230e, #101010 70%
+      );
+    }
+    h1 {
+      font-size: clamp(55px, 12vw, 140px);
+      letter-spacing: 8px;
+      margin: 15px 0;
+    }
+    .subtitle {
+      color: #ff792e;
+      letter-spacing: 5px;
+    }
+    p {
+      color: #ccc;
+      line-height: 1.6;
+    }
+    .btn {
+      display: inline-block;
+      background: #ff6b22;
+      color: #111;
+      padding: 16px 30px;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      margin-top: 20px;
+    }
+    section {
+      padding: 65px 6%;
+    }
+    h2 { color: #ff792e; }
+    .card {
+      background: #1c1c1c;
+      border: 1px solid #333;
+      border-radius: 16px;
+      padding: 25px;
+      margin: 20px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #333;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">ASCUA</div>
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="subtitle">DIGITAL STUDIO</div>
+    <h1>ASCUA</h1>
+    <p>De una chispa nace algo grande.</p>
+    <a class="btn" href="#proyectos">Ver proyectos</a>
+  </div>
+
+  <section id="servicios">
+    <h2>Nuestros servicios</h2>
+    <div class="card">
+      <h3>Diseño web</h3>
+      <p>Diseñamos páginas modernas y adaptadas al móvil.</p>
+    </div>
+    <div class="card">
+      <h3>Presencia digital</h3>
+      <p>Ayudamos a negocios a mostrar su marca en internet.</p>
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <h2>Portfolio</h2>
+    <div class="card">
+      <h3>Reformas Sevilla</h3>
+      <p>Proyecto demostrativo de una web para reformas.</p>
+      <a class="btn"
+        href="https://ascuadigital.github.io/reformas-sevilla/"
+        target="_blank" rel="noopener">
+        Ver proyecto
+      </a>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Próximamente podrás solicitar tu presupuesto aquí.</p>
+  </section>
+</main>
+
+<footer>
+  ASCUA Digital Studio · Sevilla
+</footer>
+
+</body>
+</html>
